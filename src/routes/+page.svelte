@@ -66,10 +66,6 @@
 </div>
 
 <div class="w-[700px] text-justify m-auto">
-	<p class="mt-4 text-center text-sm text-gray-400">
-		Also see my <a href="/writings/work-history/">Work History</a>.
-	</p>
-
 	<h3>Skills</h3>
 	<div class="columns-[6rem] text-base/5 [&>*]:mb-2">
 		{#each techs as tech}
