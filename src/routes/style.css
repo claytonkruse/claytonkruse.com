@@ -33,11 +33,11 @@ a:not(header *) {
 	p,
 	ol,
 	ul {
-		@apply leading-[1.1rem];
+		@apply leading-relaxed;
 	}
 
 	p {
-		@apply mb-2;
+		@apply mb-5;
 	}
 
 	hgroup {
