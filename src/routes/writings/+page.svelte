@@ -25,7 +25,7 @@
 	</a>
 </div>
 
-<nav>
+<nav class="bg-black/10 border backdrop-blur-md border-current/20 p-4 pt-3.5 rounded-md">
 	<ul>
 		{#each data.posts as item}
 			{#if !item.unlisted}
@@ -53,7 +53,7 @@
 <style>
 	@reference '../style.css';
 
-	li {
+	li:not(:last-child) {
 		@apply mb-2;
 	}
 </style>

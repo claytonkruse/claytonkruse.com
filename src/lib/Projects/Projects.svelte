@@ -57,7 +57,7 @@
 
 <div class="grid-cols-2 lg:grid-cols-3 grid gap-4">
 	{#each projects as project}
-		<article class="bg-current/5 border backdrop-blur-md border-current/20 p-4 pt-3.5 rounded-md">
+		<article class="bg-black/10 border backdrop-blur-md border-current/20 p-4 pt-3.5 rounded-md">
 			<div class="flex items-start justify-between gap-2">
 				{#if project.link || project.post}
 					<a href={project.link || project.post} target="_blank" class="min-w-0">

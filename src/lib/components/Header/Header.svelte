@@ -7,7 +7,7 @@
 
 <header class="shadow-lg">
 	<div
-		class="bg-cyan-950/30 flex flex-wrap justify-center lowercase gap-x-4 border-b border-cyan-300 px-2 font-mono backdrop-blur-xs"
+		class="bg-cyan-950/30 flex flex-wrap justify-center lowercase gap-x-4 border-b border-current/20 px-2 font-mono backdrop-blur-xs"
 	>
 		<nav>
 			<ul class="flex gap-x-4 text-balance text-center">

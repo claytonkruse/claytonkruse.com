@@ -9,7 +9,9 @@
 	<small class="font-serif"
 		>Clayton Kruse | <a href="/">https://claytonkruse.com/</a>
 		|
-		<a href="https://github.com/claytonkruse/claytonkruse.com">Source Code</a></small
+		<a href="https://github.com/claytonkruse/claytonkruse.com">Source Code</a>
+		|
+		<a href="/#contact">Contact</a></small
 	>
 
 	<ul class="lg:absolute right-5 flex gap-3 justify-center">

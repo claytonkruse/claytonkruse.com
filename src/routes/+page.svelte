@@ -87,6 +87,28 @@
 		<li>Computer physics simulations</li>
 		<li>Web dev</li>
 	</ul>
+
+	<h3 id="contact">Contact</h3>
+	<table class="m-auto">
+		<tbody>
+			<tr>
+				<td class="pr-4">Email</td>
+				<td><a href="mailto:ck@claytonkruse.com">ck@claytonkruse.com</a></td>
+			</tr>
+			<tr>
+				<td class="pr-4">Phone</td>
+				<td><a href="tel:+13147452624">(314) 745-2624</a></td>
+			</tr>
+			<tr>
+				<td class="pr-4">LinkedIn</td>
+				<td><a href="/in/">claykruse</a></td>
+			</tr>
+			<tr>
+				<td class="pr-4">GitHub</td>
+				<td><a href="/github/">claytonkruse</a></td>
+			</tr>
+		</tbody>
+	</table>
 </div>
 
 <style>
